@@ -12,6 +12,9 @@ const { d1, r2 } = hostingConfig;
 const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === "seatbelt";
 
 const localBindingConfig = {
+  // Must match the Cloudflare Worker that Workers Builds deploys to.
+  name: "lovelynailsite",
+  compatibility_date: "2026-10-26",
   main: "./worker/index.ts",
   compatibility_flags: ["nodejs_compat"],
   d1_databases: d1
