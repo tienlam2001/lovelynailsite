@@ -49,7 +49,7 @@ export function PromotionSignup({ idPrefix = "promotion" }: { idPrefix?: string 
           <label htmlFor={`${idPrefix}-name`}>Name</label>
           <input id={`${idPrefix}-name`} name="name" type="text" autoComplete="name" maxLength={120} required placeholder="Your full name" />
           <label htmlFor={`${idPrefix}-phone`}>Phone number</label>
-          <input id={`${idPrefix}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={32} required placeholder="(407) 555-0123" />
+          <input id={`${idPrefix}-phone`} name="phone" type="tel" inputMode="tel" autoComplete="tel" maxLength={32} required placeholder="Your mobile number" />
           <label htmlFor={`${idPrefix}-email`}>Email address</label>
           <input id={`${idPrefix}-email`} name="email" type="email" autoComplete="email" maxLength={160} required placeholder="you@example.com" />
           <div className="signup-honeypot" aria-hidden="true">

@@ -9,10 +9,10 @@ import { getFirebaseHours } from "./firebase-hours";
 import { menuSections, servicePages } from "./service-data";
 import { hoursSchema } from "./hours-schema";
 import { MobileExperience } from "./MobileExperience";
+import { bookingUrl } from "./booking";
 
 export const dynamic = "force-dynamic";
 
-const bookingUrl = "https://abcapp.us?appid=vqD7eIC";
 const siteUrl = "https://nailslovely.com";
 const address = "3317 Daniels Rd #106, Winter Garden, FL 34787";
 const phone = "+14076540254";

@@ -10,7 +10,7 @@ const compiled = ts.transpileModule(source, {
 const { validatePromotionSignup, savePromotionSignup } = await import(
   `data:text/javascript;base64,${Buffer.from(compiled).toString("base64")}`
 );
-const valid = { name: "Test Visitor", phone: "(407) 555-0123", email: "test@example.com", emailConsent: true, smsConsent: false };
+const valid = { name: "Test Visitor", phone: "(000) 000-0000", email: "test@example.com", emailConsent: true, smsConsent: false };
 
 test("validates and normalizes subscriber fields", () => {
   assert.deepEqual(validatePromotionSignup({ ...valid, name: " Test Visitor ", email: " TEST@EXAMPLE.COM " }), valid);

@@ -10,3 +10,4 @@ test('sitemap lists all five pages',async()=>{const xml=await readFile(new URL('
 
 test('confirmed acrylic length prices render in service guide', async()=>{const {html}=await render('/services/acrylic-nails'); for(const [name,price] of [['Medium Length','+$7'],['Long Length','+$10'],['Extra-Long Length','+$15']]) {assert.ok(html.includes(name)); assert.ok(html.includes(price));} assert.ok(!html.includes('>Extra Length<'));});
 test('confirmed regular manicure price renders', async()=>{const {html}=await render('/services/manicures');assert.match(html,/Regular Manicure/);assert.ok(html.includes('$25'));});
+test('home uses tracked booking link and no placeholder salon phone', async()=>{const {html}=await render();assert.ok(html.includes('https://go.glossos.app/lovely-web'));assert.ok(!html.includes('abcapp.us'));assert.ok(!html.includes('555-0123'));});
